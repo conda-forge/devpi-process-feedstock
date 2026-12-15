@@ -26,7 +26,8 @@ requirements:
     - hatchling >=1.32.4
     - pip
     - python ${{ python_min }}.*
-    - python-sbom >=0.1.2
+    - python-sbom >=0.6
+    - python-sbom-backend >=0.1
   run:
     - devpi-client >=7.3
     - devpi-server >=6.20.3

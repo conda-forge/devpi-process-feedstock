@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.4.0"
+  version: "1.4.1"
   python_check_max: "3.15"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/devpi-process/devpi_process-${{ version }}.tar.gz
-  sha256: 3c9b02bfac6364008c1ce8b3737eb283d36b7af09867310853d4b35702c63d26
+  sha256: ec11dd1fa9a227ace648e6586b22df6661ff2abb93eb3e8da0f6a277b1a7de4a
 
 build:
   number: 0
@@ -26,7 +26,8 @@ requirements:
     - hatchling >=1.32.4
     - pip
     - python ${{ python_min }}.*
-    - python-sbom >=0.1.2
+    - python-sbom >=0.6
+    - python-sbom-backend >=0.1
   run:
     - devpi-client >=7.3
     - devpi-server >=6.20.3
